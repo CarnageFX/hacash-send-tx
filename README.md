@@ -33,13 +33,14 @@ calls to your node.
 
 2. Python 3.8 or newer is installed (nothing else is needed).
 
-3. Start it:
+3. Start the one file you downloaded, from the folder where you saved it:
 
    ```
    python3 hacash_send.py
    ```
 
-   On Windows use `python hacash_send.py` or `py hacash_send.py`.
+   On Windows the command is usually `python` instead of `python3` (or `py`, if
+   `python` is not found). The file is the same.
    The page opens at http://127.0.0.1:8765/ . Stop with Ctrl+C.
 
    Without options the node is looked for on `127.0.0.1:8082` (the default
