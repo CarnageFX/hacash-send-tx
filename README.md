@@ -18,17 +18,18 @@ calls to your node.
 
 ## Run
 
-1. Your full node is running and synced, with the HTTP API switched on in
-   `hacash.config.ini` (it is off by default):
+1. Your full node is running and synced. The official release package ships with the
+   HTTP API already switched on in its `hacash.config.ini`, so normally there is
+   nothing to change:
 
    ```ini
    [server]
    enable = true
-   listen_ip = 127.0.0.1
    listen_port = 8082
    ```
 
-   Restart the node after changing the config.
+   Only if that section is missing or says `enable = false` (the node's built-in
+   default when the key is absent), add it and restart the node.
 
 2. Python 3.8 or newer is installed (nothing else is needed).
 
